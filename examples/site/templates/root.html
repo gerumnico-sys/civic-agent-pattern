@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <title>Choose a language</title>
+</head>
+<body>
+  <main>
+    <h1>Choose a language</h1>
+    <ul>
+      {% for code in languages %}
+        <li><a href="{{ code }}/index.html" hreflang="{{ code }}">{{ code }}</a></li>
+      {% endfor %}
+    </ul>
+  </main>
+</body>
+</html>

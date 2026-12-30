@@ -1,0 +1,23 @@
+# Local demo config. Point source.url at a real gazette search, RSS feed, or HTML page
+# when you adapt this for a live procedure.
+
+source:
+  type: html
+  url: sample-bulletin.html
+
+match:
+  case_ids:
+    - CASE-0001
+  keywords:
+    - public information
+    - información pública
+
+deadline:
+  working_days: 20
+  count_from: next_day
+  holidays_file: holidays.yaml
+
+notify:
+  handoff_dir: var/handoffs
+
+state_file: var/watcher-state.json

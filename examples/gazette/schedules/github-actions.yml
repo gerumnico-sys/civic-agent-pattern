@@ -1,0 +1,29 @@
+# Example only. Copy to .github/workflows/ if you want a hosted schedule.
+# This repository's own workflow runs tests, not a live gazette watch.
+name: gazette-watcher
+
+on:
+  schedule:
+    - cron: "15 7 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run watcher
+        env:
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+        run: python -m civic_agent.gazette --config examples/gazette/config.yaml
+      - name: Upload handoff files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gazette-handoffs
+          path: var/handoffs
+          if-no-files-found: ignore

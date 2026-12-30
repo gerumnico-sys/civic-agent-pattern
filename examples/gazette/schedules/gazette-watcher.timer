@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the civic gazette watcher on weekday mornings
+
+[Timer]
+OnCalendar=Mon..Fri 08:15
+Persistent=true
+
+[Install]
+WantedBy=timers.target

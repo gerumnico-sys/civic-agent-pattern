@@ -1,0 +1,13 @@
+slug: index
+title: Example civic campaign
+lead: A bilingual static site with no cookies, trackers, forms, or database.
+sections:
+  - heading: What this page is
+    body: >
+      This is sample content for the civic-agent-pattern template.
+      Replace it with public information about your own procedure.
+  - heading: How to take part
+    body: >
+      Read the official notice, check the deadline, and file in your own
+      name if you choose to take part. A human organiser reviews public text
+      before it is published.

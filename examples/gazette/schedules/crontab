@@ -1,0 +1,3 @@
+# Run once each weekday morning. Adjust the path and timezone for the host.
+# The job notifies only on a match and writes a handoff file for a human.
+15 8 * * 1-5 cd /opt/civic-agent-pattern && /usr/bin/python3 -m civic_agent.gazette --config examples/gazette/config.yaml

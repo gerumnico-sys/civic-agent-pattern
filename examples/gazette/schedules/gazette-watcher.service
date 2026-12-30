@@ -1,0 +1,9 @@
+[Unit]
+Description=Civic gazette watcher (one run)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/civic-agent-pattern
+EnvironmentFile=-/opt/civic-agent-pattern/.env
+ExecStart=/usr/bin/python3 -m civic_agent.gazette --config examples/gazette/config.yaml
