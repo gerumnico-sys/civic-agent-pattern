@@ -1,0 +1,13 @@
+slug: privacy
+title: Privacy
+lead: This site collects no visitor data.
+sections:
+  - heading: What we do not collect
+    body: >
+      There are no accounts, forms, analytics, advertising pixels, or
+      embedded third-party trackers. The site is a set of static files.
+  - heading: Community chat
+    body: >
+      Discussion happens in an external group chat chosen by the community.
+      Do not post personal data there. The FAQ bot answers from a public
+      knowledge file only.

@@ -1,0 +1,5 @@
+# One term per line. Add names, emails, phone numbers, or street fragments
+# that must never appear in published output.
+# Keep real personal data out of this repository. Use placeholders only
+# when testing the checker locally, and do not commit those tests' inputs.
+FORBIDDEN_PLACEHOLDER

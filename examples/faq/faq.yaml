@@ -1,0 +1,61 @@
+languages:
+  - en
+  - es
+default_language: en
+entries:
+  - id: what-is-this
+    en:
+      q: What is this campaign about?
+      a: >
+        This is a public information campaign about a fictional planning
+        application, case CASE-0001. It helps neighbours read the official
+        notice and decide whether to take part. It is not a law firm.
+    es:
+      q: ¿De qué trata esta campaña?
+      a: >
+        Es una campaña de información pública sobre una solicitud urbanística
+        ficticia, el expediente CASE-0001. Ayuda a leer el anuncio oficial y
+        a decidir si se participa. No es un despacho de abogados.
+  - id: deadline
+    en:
+      q: When is the objection deadline?
+      a: >
+        The deadline starts only when the official gazette publishes the
+        public-information notice. Count the working days stated in that
+        notice, using the official holiday calendar. This FAQ does not guess
+        a date before publication. Check the gazette and the campaign site.
+    es:
+      q: ¿Cuál es el plazo para presentar alegaciones?
+      a: >
+        El plazo empieza solo cuando el diario oficial publica el anuncio de
+        información pública. Cuente los días hábiles que indique ese anuncio,
+        con el calendario oficial de festivos. Esta FAQ no inventa una fecha
+        antes de la publicación. Consulte el diario oficial y la web.
+  - id: how-to-file
+    en:
+      q: How can someone file an objection?
+      a: >
+        Each person files in their own name, using the channel named in the
+        official notice, often a town-hall registry or an electronic office.
+        A public template may help, but the official notice controls the
+        procedure. This bot cannot file anything for you.
+    es:
+      q: ¿Cómo se presenta una alegación?
+      a: >
+        Cada persona presenta en su propio nombre, por el cauce que indique
+        el anuncio oficial, a menudo el registro del ayuntamiento o una sede
+        electrónica. Una plantilla pública puede ayudar, pero el anuncio
+        oficial manda. Este bot no puede presentar nada por usted.
+  - id: personal-data
+    en:
+      q: Will the bot keep my personal details?
+      a: >
+        Do not post names, phone numbers, identity numbers, or street
+        addresses in the group. The bot answers from this public FAQ only
+        and ignores private messages.
+    es:
+      q: ¿El bot guarda mis datos personales?
+      a: >
+        No publique nombres, teléfonos, números de identidad ni direcciones
+        en el grupo. El bot responde solo con esta FAQ pública e ignora los
+        mensajes privados.

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <title>{{ page.title }}</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: Georgia, serif; margin: 0; color: #1b1b1b; background: #f7f4ee; }
+    main, header, footer { max-width: 42rem; margin: 0 auto; padding: 1.25rem; }
+    nav a { margin-right: 0.75rem; }
+    h1 { line-height: 1.2; }
+    .lead { font-size: 1.1rem; }
+    footer { color: #444; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      {%- for item in nav %}
+        {%- if item.slug == "index" %}
+      <a href="index.html">{{ item.title }}</a>
+        {%- else %}
+      <a href="{{ item.slug }}.html">{{ item.title }}</a>
+        {%- endif %}
+      {%- endfor %}
+      {%- for code in other_langs %}
+      <a href="../{{ code }}/{{ 'index.html' if page.slug == 'index' else page.slug + '.html' }}" hreflang="{{ code }}">{{ code }}</a>
+      {%- endfor %}
+    </nav>
+  </header>
+  <main>
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead | trim }}</p>{% endif %}
+    {% for section in page.sections %}
+      <section>
+        <h2>{{ section.heading }}</h2>
+        <p>{{ section.body | trim }}</p>
+      </section>
+    {% endfor %}
+  </main>
+  <footer>
+    {%- if lang == "es" %}
+    <p>Solo páginas estáticas. Sin rastreo. Sin formularios.</p>
+    {%- else %}
+    <p>Static pages only. No tracking. No forms.</p>
+    {%- endif %}
+  </footer>
+</body>
+</html>

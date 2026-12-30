@@ -1,0 +1,13 @@
+slug: privacy
+title: Privacidad
+lead: Este sitio no recoge datos de las visitas.
+sections:
+  - heading: Qué no se recoge
+    body: >
+      No hay cuentas, formularios, analítica, píxeles publicitarios ni
+      rastreadores de terceros. El sitio es un conjunto de archivos estáticos.
+  - heading: Chat de la comunidad
+    body: >
+      La conversación ocurre en un chat de grupo externo elegido por la
+      comunidad. No publique datos personales allí. El bot de preguntas
+      responde solo con un archivo público de conocimiento.

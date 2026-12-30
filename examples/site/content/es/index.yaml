@@ -1,0 +1,13 @@
+slug: index
+title: Campaña cívica de ejemplo
+lead: Un sitio estático bilingüe, sin cookies, rastreadores, formularios ni base de datos.
+sections:
+  - heading: Qué es esta página
+    body: >
+      Este es contenido de ejemplo para la plantilla civic-agent-pattern.
+      Sustitúyalo por información pública de su propio procedimiento.
+  - heading: Cómo participar
+    body: >
+      Lea el anuncio oficial, compruebe el plazo y presente en su propio
+      nombre si decide participar. Una persona revisa el texto público
+      antes de publicarlo.
